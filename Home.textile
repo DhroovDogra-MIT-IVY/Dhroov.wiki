@@ -1,0 +1,16 @@
+== Overview ==
+This platform is an educational and research-oriented website focused on space science, STEM disciplines, and academic competitions. It provides curated content from leading space agencies and academic institutions, including NASA, ISRO, ESA, MIT, Harvard, and Stanford. The site offers study materials and practice resources for science Olympiads, competitive exams, and STEM education.
+
+== Content and Features ==
+The platform consolidates authentic research papers, scientific reports, and educational tools in one accessible location. It covers topics such as space biology, human health and medicine in space, microbial research, robotics, aerospace engineering, and related scientific disciplines. The website also provides structured guidance and reference materials to support students and researchers in their academic and research pursuits.
+
+== Accessibility ==
+The platform is publicly accessible and aims to inspire students, educators, and researchers worldwide by providing organized educational content and scientific resources.
+
+== References ==
+* NASA – Official Research Papers: https://www.nasa.gov/
+* ISRO – Space Research Publications: https://www.isro.gov.in/
+* ESA – Science & Technology Reports: https://www.esa.int/
+* MIT – Research & STEM Resources: https://www.mit.edu/
+* Harvard University – Science Publications: https://www.harvard.edu/
+* Stanford University – Research Resources: https://www.stanford.edu/Welcome to the Dhroov wiki!
